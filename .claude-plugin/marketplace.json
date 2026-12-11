@@ -1,0 +1,1 @@
+{ "name": "mis-mods", "owner": { "name": "local" }, "plugins": [ { "name": "explicar", "source": "./", "description": "Explica la palabra o frase seleccionada" } ] }
